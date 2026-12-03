@@ -1,279 +1,159 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Aadarsh | Developer Portfolio</title>
-
+    <meta name="description" content="Aadarsh Chand, a Software Engineering student building useful things with software, data and design.">
+    <title>Aadarsh Chand | Developer Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
-    <!-- NAVIGATION BAR -->
-
     <header>
         <nav class="navbar">
-
-            <a href="#home" class="logo">Aadarsh.</a>
-
-            <button class="menu-toggle" id="menu-toggle"
-                aria-label="Toggle navigation" aria-expanded="false">
-                ☰
-            </button>
+            <a href="#home" class="brand" aria-label="Aadarsh home">
+                <span class="brand-name">Aadarsh Chand</span>
+            </a>
 
             <ul class="nav-links" id="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#about">About</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle"
+                    type="button" aria-label="Switch to light theme"
+                    title="Switch theme">
+                    <span id="theme-icon" aria-hidden="true">☀</span>
+                </button>
+                <button class="menu-toggle" id="menu-toggle"
+                    type="button" aria-label="Toggle navigation" aria-expanded="false">
+                    ☰
+                </button>
+            </div>
         </nav>
     </header>
 
-
-    <!-- HOME SECTION -->
-
     <main>
-
-        
-<section id="home" class="hero">
-
-    <div class="hero-content">
-
-        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
-
-        <h1>Hello, I'm <span>Aadarsh</span></h1>
-
-        <h2>Software Engineering Student</h2>
-
-        <p class="hero-description">
-            I am pursuing a Bachelor's degree in Software
-            Engineering at the University of the South Pacific.
-
-            I enjoy learning new technologies, improving my
-            programming skills and building practical software
-            projects.
-        </p>
-
-        <a href="#projects" class="hero-button">
-            View My Projects
-        </a>
-
-    </div>
-
-    <div class="hero-image">
-        <img src="images/profile.jpg" alt="Aadarsh - Software Engineering Student">
-    </div>
-
-</section>
-
-
-
-        <!-- ABOUT SECTION -->
-
-        <section id="about" class="about section">
-
-            <h2>About Me</h2>
-
-            <div class="about-content">
-
-                <p>
-                    I am a Software Engineering student at the
-                    University of the South Pacific, currently
-                    developing my knowledge and skills in programming
-                    and software development.
-
-                    Having completed my first year, I have gained
-                    foundational knowledge in C++ programming,
-                    Discrete Mathematics, problem-solving,
-                    communication and management.
-
-                    I am passionate about technology and interested
-                    in creating useful software solutions while
-                    continuously improving my technical abilities.
+        <section class="hero home-hero" id="home">
+            <div class="hero-content">
+                <h1>Turning raw ideas into clean, <span>living code &amp; <span class="accented">design.</span></span></h1>
+                <p class="hero-description">        
+                    I bridge structured backend thinking with clean frontend execution
+                    to build software that feels effortless to use.
                 </p>
-
+                <div class="hero-actions">
+                    <a href="#projects" class="hero-button">See my builds</a>
+                    <a href="#contact" class="secondary-button">Let’s talk</a>
+                </div>
             </div>
 
-        </section>
-
-
-        <!-- SKILLS SECTION -->
-
-        <section id="skills" class="skills section">
-
-            <h2>My Technical Skills</h2>
-
-            <p class="section-description">
-                Technologies and subjects I have studied
-                or am currently learning.
-            </p>
-
-            <div class="skills-container">
-
-                <div class="skill-card">
-                    <h3>C++</h3>
-                    <p>Programming Fundamentals</p>
+            <div class="dev-console" aria-label="A quick introduction">
+                <div class="console-topbar" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                    <p>aadarsh@portfolio: ~</p>
                 </div>
-
-                <div class="skill-card">
-                    <h3>HTML & CSS</h3>
-                    <p>Webpage Structure & Styling</p>
+                <div class="console-content">
+                    <div class="console-photo">
+                        <img class="console-profile" src="images/profile-home.jpg"
+                            alt="Aadarsh, Software Engineering student">
+                        <p class="console-name">Aadarsh Chand</p>
+                    </div>
+                    <dl class="console-details">
+                        <div class="console-row">
+                            <dt>education</dt>
+                            <dd class="console-education">
+                                <strong>Bachelor of Software Engineering</strong>
+                                <span>Year 1 completed in 2026 · Degree in progress</span>
+                                <span>University of the South Pacific</span>
+                            </dd>
+                        </div>
+                        <div class="console-row">
+                            <dt>role</dt>
+                            <dd>Software Engineering student</dd>
+                        </div>
+                        <div class="console-row">
+                            <dt>based_in</dt>
+                            <dd>Fiji</dd>
+                         </div>
+                    </dl>
                 </div>
-
-                <div class="skill-card">
-                    <h3>JavaScript</h3>
-                    <p>Currently Learning</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Communication</h3>
-                    <p>Written and Verbal Communication</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Teamwork</h3>
-                    <p>Team Collaboration and Cooperation</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Management</h3>
-                    <p>Management Fundamentals and Organisation</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Problem Solving</h3>
-                    <p>Critical Thinking and Decision Making</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Discrete Mathematics</h3>
-                    <p>Problem Solving</p>
-                </div>
-
             </div>
-
         </section>
 
-
-        <!-- PROJECTS SECTION -->
-
-        <section id="projects" class="projects section">
-
-            <h2>My Projects</h2>
-
+        <section class="section projects" id="projects">
+            <p class="welcome">SELECTED WORK &amp; IDEAS</p>
+            <h2>Learning by <span>making.</span></h2>
             <p class="section-description">
-                Some projects I am developing and exploring
-                as part of my software engineering journey.
+                Projects I am developing and exploring as part of my software engineering journey.
             </p>
 
             <div class="projects-container">
-
-                <div class="project-card">
-
+                <article class="project-card">
                     <h3>Personal Portfolio Website</h3>
-
-                    <p>
-                        A personal website designed to showcase
-                        my background, technical skills and
-                        software development journey.
-                    </p>
-
-                    <div class="project-tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                    </div>
-
-                    <span class="project-status">Adding new structures and features overtime</span>
-
-                </div>
-
-
-                <div class="project-card">
-
-                    <h3>Inventory Management System</h3>
-
-                    <p>
-                        A system designed to manage product
-                        information, available stock and
-                        inventory records.
-                    </p>
-
-                    <div class="project-tags">
-                        <span>C++</span>
-                        <span>Data Structures</span>
-                    </div>
-
-                    <span class="project-status">Planned</span>
-
-                </div>
-
-
-                <div class="project-card">
-
-                    <h3>Student Expense Tracker</h3>
-
-                    <p>
-                        A proposed application for recording
-                        daily expenses, tracking budgets and
-                        monitoring spending.
-                    </p>
-
-                    <div class="project-tags">
-                        <span>JavaScript</span>
-                        <span>Database</span>
-                    </div>
-
-                    <span class="project-status">Planned</span>
-
-                </div>
+                    <p>A personal website designed to showcase my background, technical skills and software development journey.</p>
+                    <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <span class="project-status">In progress</span>
+                </article>
 
             </div>
-
         </section>
 
+        <section class="section experience" id="experience">
+            <p class="welcome">ACADEMIC EXPERIENCE</p>
+            <h2>My education &amp; <span>progress.</span></h2>
 
-        <!-- CONTACT SECTION -->
+            <article class="experience-entry">
+                <p class="experience-type">EDUCATION</p>
+                <h3>Bachelor of Software Engineering</h3>
+                <p class="experience-institution">University of the South Pacific</p>
+                <p class="experience-status">Year 1 completed in 2026 · Degree in progress</p>
+            </article>
+        </section>
 
-        <section id="contact" class="contact section">
+        <section class="section about" id="about">
+            <p class="welcome">A LITTLE ABOUT ME</p>
+            <h2>Curious by nature. <span>Building for what’s next.</span></h2>
+            <div class="about-content">
+                <p>
+                    I am a Software Engineering student at the University of the
+                    South Pacific, developing my knowledge and skills in programming
+                    and software development.
+                </p>
+                <p>
+                    Having completed my first year, I have gained foundational
+                    knowledge in C++ programming, Discrete Mathematics,
+                    problem-solving, communication and management.
+                </p>
+                <p>
+                    I am passionate about technology and interested in creating
+                    useful software solutions while continuously improving my
+                    technical abilities.
+                </p>
+            </div>
+        </section>
 
-            <h2>Get In Touch</h2>
-
+        <section class="section contact" id="contact">
+            <p class="welcome">LET’S CONNECT</p>
+            <h2>Have something in <span>mind?</span></h2>
             <p>
-                Interested in connecting, collaborating or
-                discussing technology? Feel free to contact me.
+                Interested in connecting, collaborating or discussing technology?
+                I’d be glad to hear from you.
             </p>
-
-            <a href="mailto:aadarshchand011@gmail.com"
-                class="hero-button">
-                Contact Me
+            <a href="mailto:aadarshchand011@gmail.com" class="hero-button">
+                Email me <span aria-hidden="true">&nbsp;↗</span>
             </a>
-
         </section>
-
     </main>
 
-
-    <!-- FOOTER -->
-
     <footer>
-
-        <p>
-            &copy; <span id="year"></span> Aadarsh.
-            All rights reserved.
-        </p>
-
+        <p>&copy; <span id="year"></span> Aadarsh Chand. All rights reserved.</p>
     </footer>
 
-
     <script src="script.js"></script>
-
 </body>
+
 </html>
